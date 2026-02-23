@@ -1,0 +1,3 @@
+interface:
+  display_name: "E2B Master Controller"
+  short_description: "Route E2B requests to the right skill"
